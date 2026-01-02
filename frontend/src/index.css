@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Custom Dark Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    background: #0B1120; /* Matches your background */
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    background: #334155; /* Slate-700 */
+    border-radius: 5px;
+    border: 2px solid #0B1120;
+  }
+  
+  ::-webkit-scrollbar-thumb:hover {
+    background: #475569; /* Slate-600 */
+  }
+  
+  /* Smooth Scroll */
+  html {
+    scroll-behavior: smooth;
+  }
